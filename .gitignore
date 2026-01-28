@@ -1,0 +1,95 @@
+# ==================== 数据文件 ====================
+# 数据集
+dataset/
+data/
+
+# 输出结果
+runs/
+result*/
+output/
+
+# 模板（用户配置）
+templates/
+
+# ==================== 模型权重 ====================
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+*.h5
+*.pkl
+*.safetensors
+
+# ==================== SAM3 子模块 ====================
+sam3/
+
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==================== Jupyter Notebook ====================
+.ipynb_checkpoints
+*.ipynb
+
+# ==================== 环境 ====================
+.env
+.venv
+env/
+venv/
+ENV/
+.conda/
+
+# ==================== IDE ====================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ==================== 系统文件 ====================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==================== 日志 ====================
+*.log
+logs/
+
+# ==================== 临时文件 ====================
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# ==================== 压缩文件 ====================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
